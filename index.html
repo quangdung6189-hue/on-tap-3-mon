@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Ôn Tập & Kiểm Tra 3 Môn Lý Luận Chính Trị (571 câu)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="btnHome" role="button" tabindex="0" aria-label="Về trang tổng quan">
+        <span class="brand-badge">571</span>
+        <div>
+          <h1 class="brand-title">Ôn Tập & Kiểm Tra 3 Môn</h1>
+          <p class="brand-sub">Tư tưởng HCM · Lịch sử Đảng · CNXHKH — Đủ 100% câu hỏi</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-ghost btn-sm" id="btnTheme" type="button" title="Chuyển sáng / tối">🌙 Giao diện tối</button>
+        <button class="btn btn-ghost btn-sm" id="btnResetProgress" type="button" title="Xóa tiến độ đã lưu">↺ Đặt lại tiến độ</button>
+      </div>
+    </div>
+    <nav class="subject-bar" aria-label="Chọn môn học">
+      <div class="subject-bar-inner" id="subjectTabs"></div>
+    </nav>
+  </header>
+
+  <main class="container" id="appMain">
+    <!-- Rendered dynamically by app.js -->
+  </main>
+
+  <dialog id="confirmDialog" class="modal-dialog">
+    <form method="dialog" class="modal-box">
+      <h3 id="confirmTitle" class="modal-title">Xác nhận</h3>
+      <p id="confirmMessage" class="modal-msg"></p>
+      <div class="modal-actions">
+        <button value="cancel" class="btn btn-ghost">Hủy</button>
+        <button value="confirm" id="confirmOkBtn" class="btn btn-primary">Xác nhận</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
